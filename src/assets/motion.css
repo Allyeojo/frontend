@@ -1,0 +1,47 @@
+@media (prefers-reduced-motion: no-preference) {
+  .page-enter-active {
+    transition:
+      opacity 170ms ease-out,
+      transform 170ms ease-out;
+  }
+  .page-leave-active {
+    transition: opacity 95ms ease-in;
+    pointer-events: none;
+  }
+  .page-enter-from,
+  .page-leave-to {
+    opacity: 0;
+  }
+  .page-enter-from {
+    transform: translateY(5px);
+  }
+
+  .button,
+  .primary-link,
+  .categories button,
+  .move button {
+    transition:
+      scale 120ms ease-out,
+      translate 160ms ease-out,
+      box-shadow 160ms ease-out,
+      background-color 150ms ease-out;
+  }
+  :is(.button, .categories button, .move button):enabled:active,
+  .primary-link:active {
+    scale: 0.965;
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .categories button:hover,
+  .move button:enabled:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+  }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .button.primary:enabled:hover:not(:active),
+  .primary-link:hover:not(:active) {
+    translate: 0 -2px;
+    box-shadow: 0 4px 10px color-mix(in srgb, var(--color-primary) 20%, transparent);
+  }
+}

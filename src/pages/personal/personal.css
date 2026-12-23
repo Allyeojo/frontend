@@ -1,0 +1,82 @@
+.personal {
+  color: var(--color-text);
+  overflow-wrap: anywhere;
+}
+.personal .dashboard-bar,
+.personal .line {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.personal .dashboard-bar {
+  justify-content: space-between;
+  margin-bottom: var(--space-4);
+}
+.personal .line {
+  gap: 0.5rem;
+}
+.personal .action,
+dialog .personal-actions .action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--control-min-size);
+  background: var(--color-background);
+  color: var(--color-primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 650;
+  border-radius: var(--radius-pill);
+  padding: 7px 16px;
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+}
+dialog .personal-actions .primary,
+.personal .action.primary,
+.personal .action[aria-pressed='true'] {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: var(--color-on-brand);
+}
+.personal .action:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.personal .action:enabled:hover,
+.personal a.action:hover {
+  filter: brightness(0.96);
+}
+.personal .surface {
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--rest);
+  overflow: hidden;
+  min-width: 0;
+}
+.personal .badge {
+  display: inline-flex;
+  padding: 0.2rem 0.65rem;
+  background: var(--sky);
+  border-radius: var(--radius-pill);
+  color: var(--color-primary);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+@media (max-width: 520px) {
+  .personal .action,
+  dialog .personal-actions .action {
+    font-size: 0.8rem;
+    padding: 6px 10px;
+  }
+  .personal .line {
+    gap: 0.35rem;
+  }
+}
+
+@media (max-width: 1240px) {
+  .personal {
+    padding-bottom: 6rem;
+  }
+}

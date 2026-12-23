@@ -1,0 +1,181 @@
+/* Additions use Suyeon's existing tokens. Existing page styles are unchanged. */
+.day1-hero {
+  margin-bottom: 2rem;
+}
+.day1-hero h1 {
+  font-size: var(--page-title-size);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+}
+.day1-hero p {
+  margin-top: var(--space-6);
+  color: var(--color-text);
+}
+.day1-scope {
+  padding-block: clamp(2rem, 5vw, 4rem);
+}
+.day1-scope .form-block {
+  width: min(100%, 29rem);
+  padding: 1.5rem 0;
+  display: grid;
+  gap: 1rem;
+}
+.day1-scope .form-block h1,
+.day1-scope .form-block h2 {
+  font-size: 1.7rem;
+}
+.day1-scope .form-block > button {
+  justify-self: start;
+}
+.account-page {
+  width: min(100%, 29rem);
+  margin-inline: auto;
+}
+.account-page .form-block {
+  padding: 0;
+}
+.account-page .form-block > h1 {
+  font-size: var(--page-title-size);
+  font-weight: 700;
+  letter-spacing: -0.06em;
+  margin-bottom: var(--space-6);
+}
+.account-page .form-block > button {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+.account-page .form-block > .small {
+  text-align: center;
+}
+.day1-scope .stack {
+  display: grid;
+  gap: 1.3rem;
+}
+.day1-scope .stack-small {
+  display: grid;
+  gap: 0.75rem;
+}
+.day1-scope .row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+.day1-scope .two-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.day1-scope .section-title {
+  margin: 1.5rem 0 1.2rem;
+}
+.day1-scope .panel p {
+  margin: 0.6rem 0;
+}
+.day1-scope .boxed-field {
+  padding: 1.2rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  display: grid;
+  gap: 0.6rem;
+}
+.day1-scope .field-label {
+  font-weight: 650;
+  font-size: 0.85rem;
+  color: #525365;
+}
+.day1-scope .boxed-field input,
+.day1-scope .boxed-field select {
+  width: 100%;
+  min-width: 0;
+  font-size: 1.1rem;
+}
+.day1-scope textarea {
+  resize: vertical;
+  min-height: 6rem;
+}
+.day1-scope .text-button,
+.explore .text-button {
+  display: inline-block;
+  padding: 0.35rem 0;
+  min-height: 2rem;
+  border: 0;
+  background: transparent;
+  color: var(--color-primary);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-weight: 650;
+}
+.day1-scope .button-link {
+  display: inline-flex;
+  padding: 0.65rem 1rem;
+  min-height: var(--control-min-size);
+  border-radius: var(--radius-control);
+  background: var(--color-primary);
+  color: var(--color-on-brand);
+  font-weight: 650;
+  align-items: center;
+}
+.day1-scope .button-link.secondary {
+  background: var(--color-secondary);
+  color: var(--color-primary);
+}
+.day1-scope .danger {
+  color: #a12c32;
+}
+.day1-scope .muted {
+  color: #626274;
+}
+.day1-scope .small {
+  font-size: 0.85rem;
+}
+.day1-scope .form-error {
+  padding: 0.75rem;
+  border-radius: 8px;
+  color: #89272b;
+  background: #fff0f0;
+}
+.day1-scope .form-success {
+  padding: 0.75rem;
+  border-radius: 8px;
+  color: #302b89;
+  background: var(--color-secondary);
+}
+.state-box {
+  display: grid;
+  gap: 0.75rem;
+  justify-items: center;
+  padding: 1.5rem;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  margin-block: 1rem;
+}
+.pagination {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.mock-banner,
+.integration-note {
+  background: var(--color-secondary);
+  color: #393476;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+}
+#main-content:focus-visible {
+  outline: none;
+}
+@media (max-width: 600px) {
+  .day1-scope .two-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .day1-scope .form-block {
+    padding: 1rem 0;
+  }
+}

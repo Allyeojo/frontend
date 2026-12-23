@@ -1,0 +1,277 @@
+/* Shared cabin surfaces */
+#app .site-header {
+  color: var(--color-heading);
+  background: rgb(255 255 255 / 89%);
+  border-color: var(--color-border);
+  box-shadow: 0 4px 20px rgb(23 50 91 / 4%);
+}
+
+#app .brand strong {
+  color: var(--color-primary);
+}
+#app .site-header nav a:is(.current, .router-link-active) {
+  color: var(--color-primary);
+  font-weight: 750;
+}
+#main-content :is(h2, h3) {
+  color: var(--color-heading);
+  letter-spacing: -0.035em;
+}
+#main-content
+  :is(
+    .board-meta,
+    .countdown,
+    .travel-room .meta,
+    .vote-share,
+    .times,
+    .departure-field input,
+    .dates input,
+    .course-timeline .meta,
+    time
+  ) {
+  font-family: var(--flight-type);
+  font-variant-numeric: tabular-nums;
+}
+#main-content :is(.account-shell, .discovery-home) {
+  background: transparent;
+  color: var(--color-text);
+}
+#main-content :is(.dashboard-bar, .room-head, .planner-title, .day1-hero, .container > .toolbar) {
+  background: linear-gradient(105deg, white, var(--sky));
+  border: 1px solid white;
+  border-radius: clamp(32px, 4vw, 48px);
+  padding: clamp(1rem, 2.1vw, 1.85rem) clamp(1rem, 3vw, 2.5rem);
+  box-shadow: var(--rest);
+  flex-wrap: wrap;
+}
+#main-content :is(.dashboard-bar, .planner-title, .room-head) h1 {
+  font-size: clamp(1.55rem, 2.4vw, 2.15rem);
+  font-weight: 800;
+}
+#main-content
+  :is(
+    .account-card,
+    .access-panel,
+    .container > .panel,
+    .planner .surface,
+    .planner .control-bar,
+    .travel-room .step
+  ) {
+  border: 1px solid var(--color-border);
+  background: white;
+  border-radius: var(--radius-card);
+  box-shadow: var(--rest);
+}
+#main-content :is(.travel-room .step, .container > .panel, .form-block) {
+  padding: clamp(1rem, 2vw, 1.75rem);
+}
+#main-content :is(.form-block, .account-card, .planner .control-bar) {
+  background: var(--paper);
+  border-radius: var(--radius-card);
+}
+#main-content
+  :is(
+    .primary-link,
+    .new-room,
+    .generate-button:enabled,
+    .submit,
+    .search-submit,
+    .button.primary:enabled,
+    .proposal form.row button
+  ) {
+  background: var(--color-primary);
+  color: var(--color-on-brand);
+  border-radius: var(--radius-pill);
+  box-shadow: 0 4px 10px rgb(23 50 91 / 12%);
+}
+
+#main-content .discoveries {
+  background: var(--paper);
+}
+#main-content .cards .destination {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  box-shadow: var(--rest);
+}
+#main-content .cards .destination .thumbnail {
+  border-radius: 18px;
+}
+#main-content .cards .destination .detail {
+  display: block;
+  margin-top: 0.8rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--color-border-hover);
+  color: var(--color-primary);
+}
+#main-content .destination .placeholder {
+  background: var(--sky);
+  color: var(--ink-muted);
+}
+
+/* Map and itinerary */
+#main-content .explore .filters {
+  background: var(--paper);
+}
+#main-content .explore-panel {
+  box-shadow: var(--rest);
+  background: var(--cloud);
+}
+#main-content .explore .destination.compact:not(.selected) {
+  background: white;
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+}
+#main-content .explore .destination.compact:is(:hover, :focus-visible) {
+  border-color: var(--color-primary);
+}
+#main-content .explore .cover {
+  border-radius: 28px;
+}
+#main-content :is(.course-timeline .card, .schedule .station-body) {
+  border-radius: 18px;
+}
+#main-content .planner .theme {
+  border-radius: 20px;
+}
+#main-content .planner .eyebrow {
+  font-family: var(--flight-type);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Ticket bodies, perforations and stubs */
+#main-content .travel-room :is(.proposal, .candidates) {
+  border: 1px solid var(--color-border);
+  padding: clamp(0.75rem, 1.4vw, 1.25rem);
+  background: var(--paper);
+  border-radius: var(--radius-card);
+  box-shadow: var(--rest);
+}
+#main-content .proposal li > button {
+  border-bottom-style: dashed;
+}
+#main-content .proposal .thumb {
+  background: var(--sky);
+}
+#main-content .travel-room .tabs b {
+  box-shadow: 0 0 0 5px var(--cloud);
+}
+#main-content .travel-room .poll-row {
+  box-shadow: var(--rest);
+  gap: 0.8rem;
+}
+#main-content .travel-room .poll-row.leading {
+  border-color: var(--color-border-hover);
+}
+#main-content .poll-row .vote-line {
+  position: relative;
+  border-top: 1px dashed var(--color-border-hover);
+  padding-top: 0.8rem;
+}
+#main-content .vote-line::before,
+#main-content .vote-line::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  top: -7px;
+  border-radius: 50%;
+  background: var(--cloud);
+  pointer-events: none;
+}
+#main-content .vote-line::before {
+  left: calc(-1 * var(--ticket-pad) - 7px);
+}
+#main-content .vote-line::after {
+  right: calc(-1 * var(--ticket-pad) - 7px);
+}
+#main-content .poll-row {
+  --ticket-pad: clamp(0.75rem, 2vw, 1rem);
+  padding: var(--ticket-pad);
+}
+#main-content .dashboard .room-card {
+  background: var(--paper);
+}
+#main-content .dashboard .room-card footer {
+  border-left: 1px dashed var(--color-border-hover);
+}
+#main-content .ticket {
+  border-radius: var(--radius-card);
+  box-shadow: var(--rest);
+}
+#main-content .ticket .divider {
+  width: 60%;
+  height: 12px;
+  background: repeating-linear-gradient(
+    90deg,
+    currentColor 0 1px,
+    transparent 1px 4px,
+    currentColor 4px 7px,
+    transparent 7px 9px,
+    currentColor 9px 11px,
+    transparent 11px 15px
+  );
+  opacity: 0.48;
+}
+#main-content .container .row-link {
+  border-bottom-style: dashed;
+}
+
+/* Passport marks */
+#main-content :is(.role, .phase, .rank, .countdown, :where(.ranking) .badge) {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  color: var(--stamp-green);
+  background: var(--paper);
+  border: 1px solid currentColor;
+  border-radius: var(--radius-pill);
+  rotate: -2deg;
+  padding: 0.2rem 0.6rem;
+  font-weight: 700;
+}
+#main-content :is(.rank, .countdown) {
+  border-color: var(--stamp-red);
+  color: var(--color-primary);
+  rotate: 2deg;
+}
+#main-content .role {
+  border-color: var(--stamp-gold);
+  color: var(--color-primary);
+}
+#main-content :is(.room-filters, .proposal .filters, .categories) button[aria-pressed='true'] {
+  border-radius: var(--radius-pill);
+  background: var(--color-primary);
+  color: white;
+  rotate: -1deg;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  #main-content :is(.ticket, .poll-row, .cards .destination, .draw-card) {
+    transition:
+      translate 0.22s ease,
+      box-shadow 0.22s ease,
+      transform 0.25s ease;
+  }
+  #main-content :is(.ticket, .poll-row, .cards .destination, .draw-card):hover {
+    translate: 0 -4px;
+    box-shadow: var(--lift);
+  }
+}
+@media (min-width: 1025px) and (max-width: 1240px) {
+  #main-content :is(.dashboard .rooms, .travel-room .workspace) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #main-content .travel-room .proposal {
+    position: static;
+  }
+}
+@media (max-width: 640px) {
+  #main-content .room-head .head-actions {
+    gap: 0.4rem;
+  }
+  #main-content .room-head .head-actions button {
+    padding-inline: 0.55rem;
+  }
+}

@@ -1,0 +1,68 @@
+@import url('./font.css');
+
+:root {
+  color-scheme: light;
+  --cloud: #f6f8fb;
+  --paper: #fcfbf7;
+  --sky: #eaf2fa;
+  --stamp-red: #d95d4e;
+  --stamp-gold: #e5a93c;
+  --stamp-green: #3b6e5c;
+  --color-primary: #17325b;
+  --color-secondary: var(--sky);
+  --color-background: #fff;
+  --color-background-soft: var(--cloud);
+  --color-background-mute: #e4ecf4;
+  --color-border: #d7e1ec;
+  --color-border-hover: #9aafc6;
+  --color-heading: var(--color-primary);
+  --color-text: #354d68;
+  --ink-muted: #536981;
+  --lift: 0 16px 36px rgb(23 50 91 / 12%);
+  --rest: 0 6px 22px rgb(23 50 91 / 6%);
+  --flight-type: 'SFMono-Regular', Consolas, 'Liberation Mono', 'Pretendard', monospace;
+  --color-on-brand: white;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --radius-card: 24px;
+  --radius-pill: 9999px;
+  --radius-control: 12px;
+  --page-width: 70rem;
+  --page-gutter: clamp(1rem, 5vw, 4rem);
+  --section-padding: clamp(2rem, 7vw, 5rem);
+  --page-title-size: clamp(2rem, 1.5rem + 2.5vw, 3.5rem);
+  --control-min-size: 40px;
+  --section-gap: 160px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  font-weight: normal;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  background: linear-gradient(var(--sky), var(--cloud)) top / 100% 32rem no-repeat var(--cloud);
+  transition:
+    color 0.5s,
+    background-color 0.5s;
+  line-height: 1.6;
+  font-family: 'Pretendard', 'Malgun Gothic', sans-serif;
+  font-size: 15px;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+  margin: 0;
+  font-family: 'Pretendard', 'Malgun Gothic', sans-serif;
+  color: var(--color-heading);
+  font-weight: 800;
+  letter-spacing: -0.045em;
+}
